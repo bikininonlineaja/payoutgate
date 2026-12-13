@@ -1,0 +1,4 @@
+{
+ "capturedAt": "2026-12-13T07:17:28Z to 2026-12-13T07:22:05Z",
+ "source": "CoinGecko API onchain (GeckoTerminal) read-only responses, trimmed to the fields the engine uses. API key and pagination cursor values are not stored; only whether a cursor was open."
+}
